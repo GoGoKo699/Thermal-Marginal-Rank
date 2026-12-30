@@ -1,0 +1,10 @@
+# The rank needed to imitate a thermal state
+
+How small an ensemble could fool an observer who may inspect **any half of the spins**? For independent equal-gap spins at fixed positive finite temperature, even fixed small error requires a number of pure components exponential in √n. The leading coefficient depends on temperature and the tolerated error.
+
+- README.md gives the physical question and scope.
+- science/results.md specifies the experiment and theorem.
+- science/ensemble.md covers constructing a stationary ensemble.
+- references/README.md separates prior results from this contribution.
+- learning/README.md maps 30 milestones from Watrous to the proof.
+- verification/README.md explains the checks. It checks the finite population variance, a normal-tail example and the block variance estimate.

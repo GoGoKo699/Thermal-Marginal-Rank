@@ -45,3 +45,9 @@ The first 10 steps develop the background. The remaining 20 connect the proof to
 | M30 | Where does the law stop? | Separate zero scaled cost from rank one. | [Proof](../science/ensemble.md) |
 
 Compare the [literature](../references/README.md) with the [finite checks](../verification/README.md).
+
+## Two bath energies improve perfect cooling
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.1 and 3.1 alongside the existing milestones. Split the half-register by excitation count. Which reduced blocks have too few Schmidt directions? Compare the pointwise cap on their usable mass to the Gibbs density.
+
+[Work through the argument](../science/two-energies.md).
